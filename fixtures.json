@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-11-28T07:59:56.878039+00:00",
+  "generatedAt": "2026-11-28T20:16:44.328003+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1007,7 +1007,7 @@
       "matchday": 12,
       "utcDate": "2026-11-28T15:00:00Z",
       "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Leeds United",
       "away": "Coventry City"
     },
@@ -1016,7 +1016,7 @@
       "matchday": 12,
       "utcDate": "2026-11-28T15:00:00Z",
       "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Man United",
       "away": "Brentford"
     },
@@ -1025,7 +1025,7 @@
       "matchday": 12,
       "utcDate": "2026-11-28T17:30:00Z",
       "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Ipswich Town",
       "away": "Aston Villa"
     },
