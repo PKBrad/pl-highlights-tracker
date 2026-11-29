@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-11-29T07:40:24.400636+00:00",
+  "generatedAt": "2026-11-29T20:40:10.960564+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1034,7 +1034,7 @@
       "matchday": 12,
       "utcDate": "2026-11-29T12:00:00Z",
       "date": "2026-11-29T12:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Everton",
       "away": "Liverpool"
     },
@@ -1043,7 +1043,7 @@
       "matchday": 12,
       "utcDate": "2026-11-29T14:05:00Z",
       "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Fulham",
       "away": "Bournemouth"
     },
@@ -1052,7 +1052,7 @@
       "matchday": 12,
       "utcDate": "2026-11-29T14:05:00Z",
       "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brighton Hove",
       "away": "Newcastle"
     },
@@ -1061,7 +1061,7 @@
       "matchday": 12,
       "utcDate": "2026-11-29T14:05:00Z",
       "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Sunderland",
       "away": "Tottenham"
     },
@@ -1070,7 +1070,7 @@
       "matchday": 12,
       "utcDate": "2026-11-29T14:05:00Z",
       "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Crystal Palace",
       "away": "Hull City"
     },
@@ -1079,7 +1079,7 @@
       "matchday": 12,
       "utcDate": "2026-11-29T16:30:00Z",
       "date": "2026-11-29T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Arsenal",
       "away": "Man City"
     },
