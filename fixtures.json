@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-02T02:58:20.532498+00:00",
+  "generatedAt": "2026-12-03T07:46:03.403544+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1097,7 +1097,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
       "date": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Liverpool",
       "away": "Sunderland"
     },
@@ -1106,7 +1106,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
       "date": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Hull City",
       "away": "Nottingham"
     },
@@ -1115,7 +1115,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
       "date": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Chelsea",
       "away": "Crystal Palace"
     },
@@ -1124,7 +1124,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
       "date": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Man City",
       "away": "Leeds United"
     },
@@ -1133,7 +1133,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
       "date": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Aston Villa",
       "away": "Everton"
     },
@@ -1142,7 +1142,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
       "date": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brentford",
       "away": "Arsenal"
     },
@@ -1151,7 +1151,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
       "date": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Newcastle",
       "away": "Man United"
     },
@@ -1160,7 +1160,7 @@
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
       "date": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Bournemouth",
       "away": "Brighton Hove"
     },
