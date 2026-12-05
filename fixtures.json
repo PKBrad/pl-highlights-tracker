@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-05T07:59:39.977168+00:00",
+  "generatedAt": "2026-12-05T20:40:08.290004+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1178,25 +1178,16 @@
       "matchday": 14,
       "utcDate": "2026-12-05T12:30:00Z",
       "date": "2026-12-05T12:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Chelsea",
       "away": "Liverpool"
-    },
-    {
-      "id": "560673",
-      "matchday": 14,
-      "utcDate": "2026-12-05T15:00:00Z",
-      "date": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
-      "home": "Man United",
-      "away": "Coventry City"
     },
     {
       "id": "560674",
       "matchday": 14,
       "utcDate": "2026-12-05T15:00:00Z",
       "date": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Leeds United",
       "away": "Ipswich Town"
     },
@@ -1205,7 +1196,7 @@
       "matchday": 14,
       "utcDate": "2026-12-05T15:00:00Z",
       "date": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Bournemouth",
       "away": "Hull City"
     },
@@ -1214,16 +1205,25 @@
       "matchday": 14,
       "utcDate": "2026-12-05T15:00:00Z",
       "date": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Aston Villa",
       "away": "Crystal Palace"
+    },
+    {
+      "id": "560673",
+      "matchday": 14,
+      "utcDate": "2026-12-05T16:35:00Z",
+      "date": "2026-12-05T16:35:00Z",
+      "status": "FINISHED",
+      "home": "Man United",
+      "away": "Coventry City"
     },
     {
       "id": "560680",
       "matchday": 14,
       "utcDate": "2026-12-05T17:30:00Z",
       "date": "2026-12-05T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Nottingham",
       "away": "Brighton Hove"
     },
@@ -1232,7 +1232,7 @@
       "matchday": 14,
       "utcDate": "2026-12-05T20:00:00Z",
       "date": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Brentford",
       "away": "Man City"
     },
