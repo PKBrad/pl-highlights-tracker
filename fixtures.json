@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-05T20:40:08.290004+00:00",
+  "generatedAt": "2026-12-06T07:46:38.667154+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1232,7 +1232,7 @@
       "matchday": 14,
       "utcDate": "2026-12-05T20:00:00Z",
       "date": "2026-12-05T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Brentford",
       "away": "Man City"
     },
