@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-06T07:46:38.667154+00:00",
+  "generatedAt": "2026-12-06T20:41:18.605114+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1241,7 +1241,7 @@
       "matchday": 14,
       "utcDate": "2026-12-06T14:00:00Z",
       "date": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Newcastle",
       "away": "Sunderland"
     },
@@ -1250,7 +1250,7 @@
       "matchday": 14,
       "utcDate": "2026-12-06T14:00:00Z",
       "date": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Everton",
       "away": "Fulham"
     },
@@ -1259,7 +1259,7 @@
       "matchday": 14,
       "utcDate": "2026-12-06T16:30:00Z",
       "date": "2026-12-06T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Tottenham",
       "away": "Arsenal"
     },
