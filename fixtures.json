@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-15T14:08:05.536570+00:00",
+  "generatedAt": "2026-12-16T08:41:09.636874+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1349,7 +1349,7 @@
       "matchday": 15,
       "utcDate": "2026-12-14T20:00:00Z",
       "date": "2026-12-14T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Hull City",
       "away": "Tottenham"
     },
