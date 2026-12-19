@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-19T12:28:36.047022+00:00",
+  "generatedAt": "2026-12-19T21:27:50.167377+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1358,7 +1358,7 @@
       "matchday": 16,
       "utcDate": "2026-12-19T12:30:00Z",
       "date": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brentford",
       "away": "Newcastle"
     },
@@ -1367,7 +1367,7 @@
       "matchday": 16,
       "utcDate": "2026-12-19T15:00:00Z",
       "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Leeds United",
       "away": "Fulham"
     },
@@ -1376,7 +1376,7 @@
       "matchday": 16,
       "utcDate": "2026-12-19T15:00:00Z",
       "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Man City",
       "away": "Hull City"
     },
@@ -1385,7 +1385,7 @@
       "matchday": 16,
       "utcDate": "2026-12-19T15:00:00Z",
       "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Bournemouth",
       "away": "Coventry City"
     },
@@ -1394,7 +1394,7 @@
       "matchday": 16,
       "utcDate": "2026-12-19T17:30:00Z",
       "date": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Liverpool",
       "away": "Tottenham"
     },
