@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-23T23:11:49.796065+00:00",
+  "generatedAt": "2026-12-24T06:21:08.117757+00:00",
   "matches": [
     {
       "id": "560542",
@@ -2074,13 +2074,22 @@
       "away": "Man United"
     },
     {
-      "id": "560772",
+      "id": "560779",
       "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "date": "2027-02-06T15:00:00Z",
+      "utcDate": "2027-02-05T20:00:00Z",
+      "date": "2027-02-05T20:00:00Z",
       "status": "TIMED",
-      "home": "Arsenal",
-      "away": "Liverpool"
+      "home": "Leeds United",
+      "away": "Bournemouth"
+    },
+    {
+      "id": "560776",
+      "matchday": 24,
+      "utcDate": "2027-02-06T12:30:00Z",
+      "date": "2027-02-06T12:30:00Z",
+      "status": "TIMED",
+      "home": "Ipswich Town",
+      "away": "Tottenham"
     },
     {
       "id": "560773",
@@ -2110,51 +2119,6 @@
       "away": "Coventry City"
     },
     {
-      "id": "560776",
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "date": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "home": "Ipswich Town",
-      "away": "Tottenham"
-    },
-    {
-      "id": "560777",
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "date": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "home": "Everton",
-      "away": "Newcastle"
-    },
-    {
-      "id": "560778",
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "date": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "home": "Fulham",
-      "away": "Man City"
-    },
-    {
-      "id": "560779",
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "date": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "home": "Leeds United",
-      "away": "Bournemouth"
-    },
-    {
-      "id": "560780",
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "date": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "home": "Man United",
-      "away": "Chelsea"
-    },
-    {
       "id": "560781",
       "matchday": 24,
       "utcDate": "2027-02-06T15:00:00Z",
@@ -2164,28 +2128,46 @@
       "away": "Brentford"
     },
     {
-      "id": "560782",
-      "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "id": "560780",
+      "matchday": 24,
+      "utcDate": "2027-02-06T17:30:00Z",
+      "date": "2027-02-06T17:30:00Z",
       "status": "TIMED",
-      "home": "Everton",
-      "away": "Leeds United"
+      "home": "Man United",
+      "away": "Chelsea"
     },
     {
-      "id": "560783",
-      "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "id": "560777",
+      "matchday": 24,
+      "utcDate": "2027-02-07T14:00:00Z",
+      "date": "2027-02-07T14:00:00Z",
       "status": "TIMED",
-      "home": "Coventry City",
+      "home": "Everton",
+      "away": "Newcastle"
+    },
+    {
+      "id": "560778",
+      "matchday": 24,
+      "utcDate": "2027-02-07T14:00:00Z",
+      "date": "2027-02-07T14:00:00Z",
+      "status": "TIMED",
+      "home": "Fulham",
+      "away": "Man City"
+    },
+    {
+      "id": "560772",
+      "matchday": 24,
+      "utcDate": "2027-02-07T16:30:00Z",
+      "date": "2027-02-07T16:30:00Z",
+      "status": "TIMED",
+      "home": "Arsenal",
       "away": "Liverpool"
     },
     {
       "id": "560784",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
+      "date": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "home": "Hull City",
       "away": "Sunderland"
@@ -2193,8 +2175,8 @@
     {
       "id": "560785",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
+      "date": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "home": "Aston Villa",
       "away": "Bournemouth"
@@ -2202,17 +2184,44 @@
     {
       "id": "560786",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
+      "date": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "home": "Crystal Palace",
       "away": "Brentford"
     },
     {
+      "id": "560790",
+      "matchday": 25,
+      "utcDate": "2027-02-09T20:15:00Z",
+      "date": "2027-02-09T20:15:00Z",
+      "status": "TIMED",
+      "home": "Man United",
+      "away": "Brighton Hove"
+    },
+    {
+      "id": "560782",
+      "matchday": 25,
+      "utcDate": "2027-02-10T19:30:00Z",
+      "date": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "home": "Everton",
+      "away": "Leeds United"
+    },
+    {
+      "id": "560783",
+      "matchday": 25,
+      "utcDate": "2027-02-10T19:30:00Z",
+      "date": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "home": "Coventry City",
+      "away": "Liverpool"
+    },
+    {
       "id": "560787",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T19:30:00Z",
+      "date": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "home": "Newcastle",
       "away": "Chelsea"
@@ -2220,8 +2229,8 @@
     {
       "id": "560788",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T19:30:00Z",
+      "date": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "home": "Fulham",
       "away": "Nottingham"
@@ -2229,38 +2238,29 @@
     {
       "id": "560789",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T20:15:00Z",
+      "date": "2027-02-10T20:15:00Z",
       "status": "TIMED",
       "home": "Tottenham",
       "away": "Man City"
     },
     {
-      "id": "560790",
-      "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
-      "status": "TIMED",
-      "home": "Man United",
-      "away": "Brighton Hove"
-    },
-    {
       "id": "560791",
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "date": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-11T20:00:00Z",
+      "date": "2027-02-11T20:00:00Z",
       "status": "TIMED",
       "home": "Ipswich Town",
       "away": "Arsenal"
     },
     {
-      "id": "560792",
+      "id": "560797",
       "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "date": "2027-02-20T15:00:00Z",
+      "utcDate": "2027-02-20T12:30:00Z",
+      "date": "2027-02-20T12:30:00Z",
       "status": "TIMED",
-      "home": "Man City",
-      "away": "Newcastle"
+      "home": "Arsenal",
+      "away": "Fulham"
     },
     {
       "id": "560793",
@@ -2290,42 +2290,6 @@
       "away": "Ipswich Town"
     },
     {
-      "id": "560796",
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "date": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "home": "Liverpool",
-      "away": "Hull City"
-    },
-    {
-      "id": "560797",
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "date": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "home": "Arsenal",
-      "away": "Fulham"
-    },
-    {
-      "id": "560798",
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "date": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "home": "Nottingham",
-      "away": "Man United"
-    },
-    {
-      "id": "560799",
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "date": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "home": "Brighton Hove",
-      "away": "Tottenham"
-    },
-    {
       "id": "560800",
       "matchday": 26,
       "utcDate": "2027-02-20T15:00:00Z",
@@ -2344,6 +2308,60 @@
       "away": "Aston Villa"
     },
     {
+      "id": "560792",
+      "matchday": 26,
+      "utcDate": "2027-02-20T17:30:00Z",
+      "date": "2027-02-20T17:30:00Z",
+      "status": "TIMED",
+      "home": "Man City",
+      "away": "Newcastle"
+    },
+    {
+      "id": "560796",
+      "matchday": 26,
+      "utcDate": "2027-02-21T14:00:00Z",
+      "date": "2027-02-21T14:00:00Z",
+      "status": "TIMED",
+      "home": "Liverpool",
+      "away": "Hull City"
+    },
+    {
+      "id": "560798",
+      "matchday": 26,
+      "utcDate": "2027-02-21T16:30:00Z",
+      "date": "2027-02-21T16:30:00Z",
+      "status": "TIMED",
+      "home": "Nottingham",
+      "away": "Man United"
+    },
+    {
+      "id": "560799",
+      "matchday": 26,
+      "utcDate": "2027-02-22T20:00:00Z",
+      "date": "2027-02-22T20:00:00Z",
+      "status": "TIMED",
+      "home": "Brighton Hove",
+      "away": "Tottenham"
+    },
+    {
+      "id": "560807",
+      "matchday": 27,
+      "utcDate": "2027-02-26T20:00:00Z",
+      "date": "2027-02-26T20:00:00Z",
+      "status": "TIMED",
+      "home": "Fulham",
+      "away": "Leeds United"
+    },
+    {
+      "id": "560811",
+      "matchday": 27,
+      "utcDate": "2027-02-27T12:30:00Z",
+      "date": "2027-02-27T12:30:00Z",
+      "status": "TIMED",
+      "home": "Hull City",
+      "away": "Man City"
+    },
+    {
       "id": "560802",
       "matchday": 27,
       "utcDate": "2027-02-27T15:00:00Z",
@@ -2351,15 +2369,6 @@
       "status": "TIMED",
       "home": "Crystal Palace",
       "away": "Sunderland"
-    },
-    {
-      "id": "560803",
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "date": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": "Man United",
-      "away": "Arsenal"
     },
     {
       "id": "560804",
@@ -2389,33 +2398,6 @@
       "away": "Nottingham"
     },
     {
-      "id": "560807",
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "date": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": "Fulham",
-      "away": "Leeds United"
-    },
-    {
-      "id": "560808",
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "date": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": "Aston Villa",
-      "away": "Chelsea"
-    },
-    {
-      "id": "560809",
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "date": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": "Tottenham",
-      "away": "Liverpool"
-    },
-    {
       "id": "560810",
       "matchday": 27,
       "utcDate": "2027-02-27T15:00:00Z",
@@ -2425,13 +2407,31 @@
       "away": "Brentford"
     },
     {
-      "id": "560811",
+      "id": "560809",
       "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "date": "2027-02-27T15:00:00Z",
+      "utcDate": "2027-02-27T17:30:00Z",
+      "date": "2027-02-27T17:30:00Z",
       "status": "TIMED",
-      "home": "Hull City",
-      "away": "Man City"
+      "home": "Tottenham",
+      "away": "Liverpool"
+    },
+    {
+      "id": "560808",
+      "matchday": 27,
+      "utcDate": "2027-02-28T14:00:00Z",
+      "date": "2027-02-28T14:00:00Z",
+      "status": "TIMED",
+      "home": "Aston Villa",
+      "away": "Chelsea"
+    },
+    {
+      "id": "560803",
+      "matchday": 27,
+      "utcDate": "2027-02-28T16:30:00Z",
+      "date": "2027-02-28T16:30:00Z",
+      "status": "TIMED",
+      "home": "Man United",
+      "away": "Arsenal"
     },
     {
       "id": "560812",
