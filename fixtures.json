@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-26T13:24:33.806203+00:00",
+  "generatedAt": "2026-12-26T22:00:11.649375+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1448,7 +1448,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T12:30:00Z",
       "date": "2026-12-26T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Aston Villa",
       "away": "Leeds United"
     },
@@ -1457,7 +1457,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T15:00:00Z",
       "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Everton",
       "away": "Sunderland"
     },
@@ -1466,7 +1466,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T15:00:00Z",
       "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Fulham",
       "away": "Brighton Hove"
     },
@@ -1475,7 +1475,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T15:00:00Z",
       "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Tottenham",
       "away": "Bournemouth"
     },
@@ -1484,7 +1484,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T15:00:00Z",
       "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Ipswich Town",
       "away": "Brentford"
     },
@@ -1493,7 +1493,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T17:30:00Z",
       "date": "2026-12-26T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Hull City",
       "away": "Liverpool"
     },
@@ -1502,7 +1502,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T20:00:00Z",
       "date": "2026-12-26T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Newcastle",
       "away": "Man City"
     },
