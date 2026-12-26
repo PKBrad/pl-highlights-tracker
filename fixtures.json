@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-26T06:10:16.515923+00:00",
+  "generatedAt": "2026-12-26T13:24:33.806203+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1448,7 +1448,7 @@
       "matchday": 17,
       "utcDate": "2026-12-26T12:30:00Z",
       "date": "2026-12-26T12:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Aston Villa",
       "away": "Leeds United"
     },
