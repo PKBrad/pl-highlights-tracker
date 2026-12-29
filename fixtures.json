@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-29T07:21:40.662812+00:00",
+  "generatedAt": "2026-12-29T20:07:21.697681+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1538,7 +1538,7 @@
       "matchday": 18,
       "utcDate": "2026-12-29T19:30:00Z",
       "date": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Hull City",
       "away": "Leeds United"
     },
@@ -1547,7 +1547,7 @@
       "matchday": 18,
       "utcDate": "2026-12-29T19:30:00Z",
       "date": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Tottenham",
       "away": "Brighton Hove"
     },
