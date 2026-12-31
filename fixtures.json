@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2026-12-30T19:41:42.095148+00:00",
+  "generatedAt": "2026-12-31T06:45:31.875201+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1565,7 +1565,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T19:30:00Z",
       "date": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Fulham",
       "away": "Arsenal"
     },
@@ -1574,7 +1574,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T19:30:00Z",
       "date": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Coventry City",
       "away": "Brentford"
     },
@@ -1583,7 +1583,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T19:30:00Z",
       "date": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Newcastle",
       "away": "Nottingham"
     },
@@ -1592,7 +1592,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T19:30:00Z",
       "date": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Man United",
       "away": "Sunderland"
     },
@@ -1601,7 +1601,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T19:30:00Z",
       "date": "2026-12-30T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Crystal Palace",
       "away": "Bournemouth"
     },
@@ -1610,7 +1610,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T20:15:00Z",
       "date": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Aston Villa",
       "away": "Liverpool"
     },
@@ -1619,7 +1619,7 @@
       "matchday": 18,
       "utcDate": "2026-12-30T20:15:00Z",
       "date": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Ipswich Town",
       "away": "Chelsea"
     },
