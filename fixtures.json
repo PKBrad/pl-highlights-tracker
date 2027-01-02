@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "Premier League",
-  "generatedAt": "2027-01-01T20:00:10.810195+00:00",
+  "generatedAt": "2027-01-02T06:42:50.852231+00:00",
   "matches": [
     {
       "id": "560542",
@@ -1628,7 +1628,7 @@
       "matchday": 19,
       "utcDate": "2027-01-01T20:00:00Z",
       "date": "2027-01-01T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Leeds United",
       "away": "Everton"
     },
